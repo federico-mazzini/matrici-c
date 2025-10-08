@@ -15,26 +15,5 @@
 using namespace std;
 
 int main() {
-    srand(time(NULL));   // inizializza il generatore random
-
-    const int N = 9;
-    int mat[N][N];
-
-    // --- 1. Riempimento matrice ---
-    for (int i = 0; i < N; i++) {
-        for (int j = 0; j < N; j++) {
-            mat[i][j] = rand() % 10; // valori da 0 a 9
-        }
-    }
-
-    // --- 2. Stampa matrice ---
-    cout << "Matrice 9 x 9:\n";
-    for (int i = 0; i < N; i++) {
-        for (int j = 0; j < N; j++) {
-            cout << mat[i][j] << " ";
-        }
-        cout << endl;
-    }
-
     return 0;
 }

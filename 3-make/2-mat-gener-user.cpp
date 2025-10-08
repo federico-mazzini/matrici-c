@@ -14,38 +14,6 @@
 using namespace std;
 
 int main() {
-    srand(time(NULL));
-
-    const int DIM_MAX = 10;
-    int dim;
-
-    // 1. Input dimensione
-    do {
-        cout << "Inserire la dimensione della matrice (max " << DIM_MAX << "): ";
-        cin >> dim;
-        if (dim > DIM_MAX) {
-            cout << "Errore: dimensione troppo grande. Reinserire.\n";
-        }
-    } while (dim > DIM_MAX);
-
-    // 2. Creazione matrice dinamica con std::vector
-    vector<vector<int>> mat(dim, vector<int>(dim));
-
-    // 3. Riempimento casuale
-    for (int i = 0; i < dim; i++) {
-        for (int j = 0; j < dim; j++) {
-            mat[i][j] = rand() % 10;
-        }
-    }
-
-    // 4. Stampa matrice
-    cout << "\nMatrice generata:\n";
-    for (int i = 0; i < dim; i++) {
-        for (int j = 0; j < dim; j++) {
-            cout << mat[i][j] << " ";
-        }
-        cout << endl;
-    }
 
     return 0;
 }
